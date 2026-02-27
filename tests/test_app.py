@@ -19,8 +19,7 @@ def test_get_index_returns_html() -> None:
 def test_get_welcome() -> None:
     response = client.get("/welcome")
     assert response.status_code == 200
-    assert response.json() == {"message": "Авторелоад действительно работает"}
-
+    assert response.json() == {"message": "Авторелоад действительно работает"} 
 
 def test_calculate_sum() -> None:
     response = client.post("/calculate", json={"num1": 5, "num2": 10})
